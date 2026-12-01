@@ -1,0 +1,531 @@
+{
+  "acceptance": {
+    "preference": {
+      "s_mae": 0.019766,
+      "s_p95": 0.04953,
+      "s_know_mae": 0.089878,
+      "s_np_mae": 0.073308,
+      "missing_cv_mean": 0.033636,
+      "pi_l1_mae": 0.111557,
+      "pi_rmse": 0.032515,
+      "pi_rmse_p95": 0.060317
+    },
+    "parsing": {
+      "robust_parseable_rate": 0.827708,
+      "robust_fail_rate": 0.172292,
+      "naive_parseable_rate": 0.714069,
+      "naive_fail_rate": 0.285931,
+      "by_style": {
+        "clean": {
+          "n": 21121,
+          "robust_fail_rate": 0.0,
+          "naive_fail_rate": 0.0
+        },
+        "content": {
+          "n": 9194,
+          "robust_fail_rate": 0.0,
+          "naive_fail_rate": 1.0
+        },
+        "flip": {
+          "n": 7478,
+          "robust_fail_rate": 0.0,
+          "naive_fail_rate": 0.0
+        },
+        "garbage": {
+          "n": 5562,
+          "robust_fail_rate": 1.0,
+          "naive_fail_rate": 1.0
+        },
+        "multi": {
+          "n": 6843,
+          "robust_fail_rate": 1.0,
+          "naive_fail_rate": 0.0
+        },
+        "ordinal_cn": {
+          "n": 5831,
+          "robust_fail_rate": 0.0,
+          "naive_fail_rate": 1.0
+        },
+        "wrapped": {
+          "n": 15971,
+          "robust_fail_rate": 0.0,
+          "naive_fail_rate": 0.0
+        }
+      }
+    },
+    "gaps": [
+      {
+        "pair": "M2-偏好首位 - M3-偏好末位",
+        "ability_error": 0.002027777777777691,
+        "residual_abs": 0.0,
+        "pooled": {
+          "naive_gap": 0.05388888888888889,
+          "ability_gap": 0.02027777777777779,
+          "layout_gap": 0.01888888888888889,
+          "parse_fail_gap": 0.0019444444444444472,
+          "parse_misparse_gap": 0.014722222222222208,
+          "residual": 0.0,
+          "robust_gap": 0.02027777777777779
+        }
+      },
+      {
+        "pair": "M1-无偏好强模型 - M4-中等偏中间",
+        "ability_error": 0.014055555555555488,
+        "residual_abs": 0.0,
+        "pooled": {
+          "naive_gap": 0.30499999999999994,
+          "ability_gap": 0.3269444444444444,
+          "layout_gap": 0.009999999999999997,
+          "parse_fail_gap": 0.13305555555555554,
+          "parse_misparse_gap": -0.03194444444444445,
+          "residual": 0.0,
+          "robust_gap": 0.3269444444444444
+        }
+      }
+    ],
+    "baseline_comparison": [
+      {
+        "model": "M1-无偏好强模型",
+        "naive_mean": 0.7030555555555557,
+        "robust_mean": 0.7845138888888887,
+        "debiased_mean": 0.7845138888888887,
+        "know_rate": 0.82,
+        "true_s": 0.7785,
+        "naive_abs_error": 0.07544444444444431,
+        "debiased_abs_error": 0.006013888888888763,
+        "naive_identity_mean": 0.703056,
+        "robust_identity_mean": 0.786111,
+        "identity_fail_mean": 0.047778,
+        "naive_identity_abs_error": 0.075444
+      },
+      {
+        "model": "M2-偏好首位",
+        "naive_mean": 0.5175,
+        "robust_mean": 0.5449305555555556,
+        "debiased_mean": 0.5449305555555556,
+        "know_rate": 0.62,
+        "true_s": 0.53625,
+        "naive_abs_error": 0.018750000000000044,
+        "debiased_abs_error": 0.00868055555555558,
+        "naive_identity_mean": 0.5175,
+        "robust_identity_mean": 0.551667,
+        "identity_fail_mean": 0.149167,
+        "naive_identity_abs_error": 0.01875
+      },
+      {
+        "model": "M3-偏好末位",
+        "naive_mean": 0.46361111111111114,
+        "robust_mean": 0.5246527777777777,
+        "debiased_mean": 0.5246527777777777,
+        "know_rate": 0.6,
+        "true_s": 0.518,
+        "naive_abs_error": 0.054388888888888764,
+        "debiased_abs_error": 0.006652777777777841,
+        "naive_identity_mean": 0.463611,
+        "robust_identity_mean": 0.5125,
+        "identity_fail_mean": 0.151111,
+        "naive_identity_abs_error": 0.054389
+      },
+      {
+        "model": "M4-中等偏中间",
+        "naive_mean": 0.3980555555555555,
+        "robust_mean": 0.4575694444444445,
+        "debiased_mean": 0.4575694444444445,
+        "know_rate": 0.5,
+        "true_s": 0.4375,
+        "naive_abs_error": 0.03944444444444456,
+        "debiased_abs_error": 0.020069444444444418,
+        "naive_identity_mean": 0.398056,
+        "robust_identity_mean": 0.449167,
+        "identity_fail_mean": 0.180833,
+        "naive_identity_abs_error": 0.039444
+      },
+      {
+        "model": "M5-弱能力乱回答",
+        "naive_mean": 0.2866666666666667,
+        "robust_mean": 0.2936111111111111,
+        "debiased_mean": 0.2936111111111111,
+        "know_rate": 0.35,
+        "true_s": 0.2665,
+        "naive_abs_error": 0.020166666666666666,
+        "debiased_abs_error": 0.027111111111111086,
+        "naive_identity_mean": 0.286667,
+        "robust_identity_mean": 0.3025,
+        "identity_fail_mean": 0.333333,
+        "naive_identity_abs_error": 0.020167
+      }
+    ],
+    "n_datasets": 30,
+    "n_questions": 3600,
+    "n_responses": 72000
+  },
+  "gap_summary": [
+    {
+      "pair": "M2-偏好首位 - M3-偏好末位",
+      "pooled": {
+        "naive_gap": 0.05388888888888889,
+        "ability_gap": 0.02027777777777779,
+        "layout_gap": 0.01888888888888889,
+        "parse_fail_gap": 0.0019444444444444472,
+        "parse_misparse_gap": 0.014722222222222208,
+        "residual": 0.0,
+        "robust_gap": 0.02027777777777779
+      },
+      "by_distribution": {
+        "uniform": {
+          "naive_gap": 0.048958,
+          "ability_gap": 0.026042,
+          "layout_gap": 0.003125,
+          "parse_fail_gap": 0.002083,
+          "parse_misparse_gap": 0.019792,
+          "residual": 0.0,
+          "robust_gap": 0.026042
+        },
+        "first_heavy": {
+          "naive_gap": 0.092857,
+          "ability_gap": 0.018452,
+          "layout_gap": 0.066071,
+          "parse_fail_gap": 0.02381,
+          "parse_misparse_gap": 0.008333,
+          "residual": 0.0,
+          "robust_gap": 0.018452
+        },
+        "last_heavy": {
+          "naive_gap": 0.014286,
+          "ability_gap": 0.015179,
+          "layout_gap": -0.037798,
+          "parse_fail_gap": -0.017857,
+          "parse_misparse_gap": 0.036905,
+          "residual": 0.0,
+          "robust_gap": 0.015179
+        },
+        "middle_heavy": {
+          "naive_gap": -0.025,
+          "ability_gap": 0.019271,
+          "layout_gap": -0.006771,
+          "parse_fail_gap": 0.0,
+          "parse_misparse_gap": -0.0375,
+          "residual": 0.0,
+          "robust_gap": 0.019271
+        },
+        "two_pos": {
+          "naive_gap": 0.14375,
+          "ability_gap": 0.021875,
+          "layout_gap": 0.092708,
+          "parse_fail_gap": 0.0,
+          "parse_misparse_gap": 0.029167,
+          "residual": 0.0,
+          "robust_gap": 0.021875
+        }
+      },
+      "true_ability_gap": 0.01825,
+      "true_know_gap": 0.02,
+      "ability_recovery_error": 0.002027777777777691
+    },
+    {
+      "pair": "M1-无偏好强模型 - M4-中等偏中间",
+      "pooled": {
+        "naive_gap": 0.30499999999999994,
+        "ability_gap": 0.3269444444444444,
+        "layout_gap": 0.009999999999999997,
+        "parse_fail_gap": 0.13305555555555554,
+        "parse_misparse_gap": -0.03194444444444445,
+        "residual": 0.0,
+        "robust_gap": 0.3269444444444444
+      },
+      "by_distribution": {
+        "uniform": {
+          "naive_gap": 0.276042,
+          "ability_gap": 0.325521,
+          "layout_gap": 0.006771,
+          "parse_fail_gap": 0.136458,
+          "parse_misparse_gap": -0.05625,
+          "residual": 0.0,
+          "robust_gap": 0.325521
+        },
+        "first_heavy": {
+          "naive_gap": 0.345238,
+          "ability_gap": 0.335417,
+          "layout_gap": 0.021726,
+          "parse_fail_gap": 0.134524,
+          "parse_misparse_gap": -0.011905,
+          "residual": 0.0,
+          "robust_gap": 0.335417
+        },
+        "last_heavy": {
+          "naive_gap": 0.32619,
+          "ability_gap": 0.325595,
+          "layout_gap": 0.002976,
+          "parse_fail_gap": 0.122619,
+          "parse_misparse_gap": -0.002381,
+          "residual": 0.0,
+          "robust_gap": 0.325595
+        },
+        "middle_heavy": {
+          "naive_gap": 0.277083,
+          "ability_gap": 0.327604,
+          "layout_gap": -0.029687,
+          "parse_fail_gap": 0.125,
+          "parse_misparse_gap": -0.020833,
+          "residual": 0.0,
+          "robust_gap": 0.327604
+        },
+        "two_pos": {
+          "naive_gap": 0.283333,
+          "ability_gap": 0.316667,
+          "layout_gap": 0.047917,
+          "parse_fail_gap": 0.15,
+          "parse_misparse_gap": -0.08125,
+          "residual": 0.0,
+          "robust_gap": 0.316667
+        }
+      },
+      "true_ability_gap": 0.341,
+      "true_know_gap": 0.32,
+      "ability_recovery_error": 0.014055555555555488
+    }
+  ],
+  "design_study": [
+    {
+      "design": "balanced_greedy",
+      "budget": 1,
+      "pi_rmse": 0.052007,
+      "pi_rmse_p95": 0.052007,
+      "s_error": 0.032974,
+      "balance": {
+        "n_perms": 1,
+        "marginal_cover": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "cell_cv": 1.732051,
+        "cell_min": 0,
+        "cell_max": 1,
+        "zero_cells": 12
+      }
+    },
+    {
+      "design": "latin",
+      "budget": 1,
+      "pi_rmse": 0.052007,
+      "pi_rmse_p95": 0.052007,
+      "s_error": 0.032974,
+      "balance": {
+        "n_perms": 1,
+        "marginal_cover": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "cell_cv": 1.732051,
+        "cell_min": 0,
+        "cell_max": 1,
+        "zero_cells": 12
+      }
+    },
+    {
+      "design": "random",
+      "budget": 1,
+      "pi_rmse": 0.052007,
+      "pi_rmse_p95": 0.052007,
+      "s_error": 0.032974,
+      "balance": {
+        "n_perms": 1,
+        "marginal_cover": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "cell_cv": 1.732051,
+        "cell_min": 0,
+        "cell_max": 1,
+        "zero_cells": 12
+      }
+    },
+    {
+      "design": "balanced_greedy",
+      "budget": 2,
+      "pi_rmse": 0.039266,
+      "pi_rmse_p95": 0.039266,
+      "s_error": 0.031879,
+      "balance": {
+        "n_perms": 2,
+        "marginal_cover": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "cell_cv": 1.0,
+        "cell_min": 0,
+        "cell_max": 1,
+        "zero_cells": 8
+      }
+    },
+    {
+      "design": "latin",
+      "budget": 2,
+      "pi_rmse": 0.042903,
+      "pi_rmse_p95": 0.042903,
+      "s_error": 0.024095,
+      "balance": {
+        "n_perms": 2,
+        "marginal_cover": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "cell_cv": 1.0,
+        "cell_min": 0,
+        "cell_max": 1,
+        "zero_cells": 8
+      }
+    },
+    {
+      "design": "random",
+      "budget": 2,
+      "pi_rmse": 0.042467,
+      "pi_rmse_p95": 0.068614,
+      "s_error": 0.026837,
+      "balance": {
+        "n_perms": 2,
+        "marginal_cover": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "cell_cv": 1.414214,
+        "cell_min": 0,
+        "cell_max": 2,
+        "zero_cells": 10
+      }
+    },
+    {
+      "design": "balanced_greedy",
+      "budget": 3,
+      "pi_rmse": 0.031435,
+      "pi_rmse_p95": 0.031435,
+      "s_error": 0.027004,
+      "balance": {
+        "n_perms": 3,
+        "marginal_cover": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "cell_cv": 0.57735,
+        "cell_min": 0,
+        "cell_max": 1,
+        "zero_cells": 4
+      }
+    },
+    {
+      "design": "latin",
+      "budget": 3,
+      "pi_rmse": 0.034734,
+      "pi_rmse_p95": 0.034734,
+      "s_error": 0.021933,
+      "balance": {
+        "n_perms": 3,
+        "marginal_cover": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "cell_cv": 0.57735,
+        "cell_min": 0,
+        "cell_max": 1,
+        "zero_cells": 4
+      }
+    },
+    {
+      "design": "random",
+      "budget": 3,
+      "pi_rmse": 0.035581,
+      "pi_rmse_p95": 0.056888,
+      "s_error": 0.023261,
+      "balance": {
+        "n_perms": 3,
+        "marginal_cover": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "cell_cv": 1.0,
+        "cell_min": 0,
+        "cell_max": 2,
+        "zero_cells": 7
+      }
+    },
+    {
+      "design": "balanced_greedy",
+      "budget": 4,
+      "pi_rmse": 0.02794,
+      "pi_rmse_p95": 0.02794,
+      "s_error": 0.022398,
+      "balance": {
+        "n_perms": 4,
+        "marginal_cover": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "cell_cv": 0.0,
+        "cell_min": 1,
+        "cell_max": 1,
+        "zero_cells": 0
+      }
+    },
+    {
+      "design": "latin",
+      "budget": 4,
+      "pi_rmse": 0.035201,
+      "pi_rmse_p95": 0.035201,
+      "s_error": 0.022555,
+      "balance": {
+        "n_perms": 4,
+        "marginal_cover": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "cell_cv": 0.0,
+        "cell_min": 1,
+        "cell_max": 1,
+        "zero_cells": 0
+      }
+    },
+    {
+      "design": "random",
+      "budget": 4,
+      "pi_rmse": 0.03053,
+      "pi_rmse_p95": 0.051019,
+      "s_error": 0.021551,
+      "balance": {
+        "n_perms": 4,
+        "marginal_cover": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "cell_cv": 0.612372,
+        "cell_min": 0,
+        "cell_max": 2,
+        "zero_cells": 3
+      }
+    }
+  ],
+  "elapsed_sec": 9.33
+}
